@@ -1,0 +1,8 @@
+ultralytics==8.4.61
+opencv-python
+numpy
+PyYAML
+pandas
+matplotlib
+ipykernel
+lapx

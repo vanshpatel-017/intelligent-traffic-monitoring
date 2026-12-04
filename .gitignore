@@ -1,0 +1,42 @@
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local dataset, source downloads, and videos
+data/raw/
+data/Indian_Traffic_10_Class/
+data/input_video.*
+*.mp4
+*.avi
+
+# Generated training runs and outputs
+runs/*
+!runs/.gitkeep
+!runs/detect/
+runs/detect/*
+!runs/detect/indian_traffic_yolov8s/
+runs/detect/indian_traffic_yolov8s/*
+!runs/detect/indian_traffic_yolov8s/args.yaml
+!runs/detect/indian_traffic_yolov8s/results.csv
+!runs/detect/indian_traffic_yolov8s/results.png
+!runs/detect/indian_traffic_yolov8s/confusion_matrix_normalized.png
+!runs/detect/indian_traffic_yolov8s_v2/
+runs/detect/indian_traffic_yolov8s_v2/*
+!runs/detect/indian_traffic_yolov8s_v2/args.yaml
+!runs/detect/indian_traffic_yolov8s_v2/results.csv
+!runs/detect/indian_traffic_yolov8s_v2/training_curves.png
+!runs/detect/indian_traffic_yolov8s_v2/recovered_validation/
+runs/detect/indian_traffic_yolov8s_v2/recovered_validation/*
+!runs/detect/indian_traffic_yolov8s_v2/recovered_validation/confusion_matrix_normalized.png
+outputs/*
+!outputs/.gitkeep
+!outputs/output.mp4
+
+# Auxiliary downloads and temporary files
+/yolov8s.pt
+*.log
+.DS_Store
+Thumbs.db
